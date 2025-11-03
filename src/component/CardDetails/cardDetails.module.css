@@ -1,0 +1,195 @@
+.wrapper {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .card {
+    display: flex;
+    width:100vw;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .image_section {
+    flex: 1;
+    border-right: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .image_section img {
+    width: 50%;
+    height: auto;
+    border-radius: 5px;
+  }
+  
+
+  .details_section {
+    flex: 2;
+    padding: 20px;
+  }
+  
+  .details_section h2 {
+    margin: 0;
+    font-size: 1.5em;
+    color: #333;
+  }
+  
+  .details_section p {
+    margin: 5px 0 10px;
+    color: #555;
+  }
+  
+  .price {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+  }
+  
+  .price .current_price {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ff5722;
+    margin-right: 10px;
+  }
+  
+ 
+  
+  .sizes p {
+    margin-bottom: 10px;
+  }
+  
+  .sizes button {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 5px 10px;
+    margin-right: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    color: black;
+  }
+  
+  .sizes .selected {
+    background: #ff5722;
+    color: #fff;
+    border: none;
+  }
+  
+
+  .offers{
+   width: 15%;
+   margin-top: .7rem;
+   display: flex;
+   justify-content: space-around;
+  }
+ 
+  .actions {
+    margin-top: 20px;
+  }
+  
+  .actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+  
+  .actions .add_to_cart {
+    background: #ff9800;
+    color: #fff;
+  }
+  
+  .actions .buy-now {
+    background: #388e3c;
+    color: #fff;
+  }
+
+
+
+  @media (max-width: 768px) {
+    .wrapper{
+        height: 140vh;
+        width: 80vw;
+        margin: 0 auto;
+    }
+    .card {
+      flex-direction: column;
+      width:100vw
+    }
+  
+    .image_section {
+      border-right: none;
+      border-bottom: 1px solid #ddd;
+      padding: 15px;
+    }
+  
+    .details_section {
+      padding: 15px;
+    }
+  
+    .price .current_price {
+      font-size: 1.2em;
+    }
+  
+  
+  
+  
+  
+    .actions button {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+  
+    .actions .add_to_cart,
+    .actions .buy-now {
+      font-size: 1em;
+    }
+  }
+
+  @media (max-width:650px) {
+    .wrapper{
+        height: 130vh;
+        width: 80vw;
+        margin: 0 auto;
+    }
+  }
+
+
+  
+  @media (max-width: 504px) {
+    .wrapper{
+        height: 110vh;
+        width: 90vw;
+    }
+    .card {
+        flex-direction: column;
+        width: 95%;
+      }
+
+    .price .current-price {
+      font-size: 1em;
+    }
+
+  
+    .sizes button {
+      padding: 5px 8px;
+      font-size: 0.9em;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .wrapper{
+        height: 100vh;
+        width: 80vw;
+        margin: 0 auto;
+    }
+  }
+

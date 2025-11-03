@@ -1,0 +1,25 @@
+.wrapper{
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.769);
+    box-shadow: -1px 10px 10px 3px;
+    margin: 3.8rem 0 0 0;
+    overflow: auto;
+
+}
+
+.container{
+    display: flex;
+    width: 100vw;
+    justify-content: space-evenly;
+    gap: 65px !important;
+}
+.wrapper::-webkit-scrollbar{
+    display: none;
+}
+
+
+@media (max-width: 990px) {
+    .wrapper{
+        margin: 2.8rem 0 0 0;  
+    }
+  }

@@ -1,0 +1,14 @@
+.cardParent{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    width:100%;
+    margin: 0 auto;
+}
+
+
+  @media (max-width: 420px) {
+    .filterContainer{
+        width: 7rem;
+    }
+  }
